@@ -53,6 +53,47 @@ Java
 ## *The development team (students) break sprint objectives into user stories,they use the messaging platform for chatting project related issues and chat-bot is used to initiate the daily scrum
 ## *Lecturers uses mostly the sprint review comments to grade students and they have a super user in the system 
 
+### 4. Logical (Class) View
+
+This is a description of the logical view of the architecture. It describes the most important classes, their organization in service packages and subsystems, and the organization of these subsystems into layers. It also describes the most important use-case realizations, for example, the dynamic aspects of the architecture. A class diagram is included to illustrate the relationships between architecturally significant classes, subsystems, packages and layers.
+
+### 4.1 Layering
+
+The skittles system is divided into layers. The layering model of the application is based on associating each layer with a particular responsibility. This model was chosen because it separates various system responsibilities from one another so as to improve system development, re-usability and maintenance.
+
+### *Class diagram
+![](https://github.com/SimbarasheJehol/SkittlesGroup2/blob/master/wiki%20diagrams/layer.png)
+
+### 5. Process View
+
+It elaborates the run time behavior of the system. The Activity diagram illustrates the skittles organized as executable processes. Processes exist to support students,lecturers and product owner activities as specified in the use case diagram.
+
+![](https://github.com/SimbarasheJehol/SkittlesGroup2/blob/master/wiki%20diagrams/processview.png)
+
+### 6. Development View
+
+The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
+
+### Component Diagram: 
+
+![](https://github.com/SimbarasheJehol/SkittlesGroup2/blob/master/wiki%20diagrams/component1.png)
+
+### 7. Physical View
+
+A deployment diagram is shown below to visualize the software to hardware implementation of the system. The deployment diagram illustrates the flow of data from the moment enters data until the functionality is performed by the system.That is how the system will be deployed physically
+
+Deployment diagram: 
+
+![](https://github.com/SimbarasheJehol/SkittlesGroup2/blob/master/wiki%20diagrams/deployment%20diagram.png)
+
+
+
+
+
+
+
+
+
 
 
 
