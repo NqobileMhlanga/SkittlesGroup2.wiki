@@ -47,3 +47,10 @@ Proof of meetings:
 ### 2) Daily Scrum Meeting: Refer to WhatsApp Sprint 3 chat.txt
 ### 3) Backlog Refinement Meeting: Refer to taiga timeline.
 ### 4) Sprint Retrospective meeting: Takes place 15 October 2019 with the marker.
+
+# Sprint 4:
+
+Proof of meetings:
+
+### 1) Sprint Planning Meeting:
+21 October 2019
